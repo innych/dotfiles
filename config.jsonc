@@ -1,0 +1,98 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 25,
+  "spacing": 8,
+  "modules-left": [
+    "sway/workspaces"
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "battery",
+    "network",
+    "pulseaudio",
+    "backlight"
+  ],
+  "sway/workspaces": {
+    "format": "<span size='x-large'>{name}</span>"
+  },
+  "clock": {
+    "format": "<span size='x-large' rise='1500'>󱢖</span> <span size='x-large'>{:%H:%M}</span> <span size='x-large' rise='1500'>󱢖</span>",
+    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+    "format-alt": "<span size='x-large'>{:%A, %d %B %Y}</span>"
+  },
+  "battery": {
+    "format": "{capacity}% <span size='x-large'>{icon}</span>",
+    "format-charging": "{capacity}% <span size='x-large'>{icon}</span>",
+    "format-plugged": "{capacity}% <span size='x-large'>󱞜</span>",
+    "format-alt": "{time} Left",
+    "format-icons": {
+      "default": [
+        "󰂎",
+        "󰁺",
+        "󰁻",
+        "󰁼",
+        "󰁽",
+        "󰁾",
+        "󰁿",
+        "󰂀",
+        "󰂁",
+        "󰂂",
+        "󰁹"
+      ],
+      "charging": [
+        "󰢟",
+        "󰢜",
+        "󰂆",
+        "󰂇",
+        "󰂈",
+        "󰢝",
+        "󰂉",
+        "󰢞",
+        "󰂊",
+        "󰂋",
+        "󰂅"
+      ]
+    }
+  },
+  "network": {
+    "format-wifi": "{essid} <span size='x-large'>{icon}</span>",
+    "format-icons": [
+      "󰤟",
+      "󰤢",
+      "󰤥",
+      "󰤨"
+    ]
+  },
+  "pulseaudio": {
+    "format": "{volume}% <span size='x-large'>{icon}</span>",
+    "format-muted": "{volume}% <span size='x-large'></span>",
+    "format-icons": {
+      "headphone": "",
+      "headset": "",
+      "default": [
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    "on-click": "pavucontrol"
+  },
+  "backlight": {
+    "format": "{percent}% <span size='x-large'>{icon}</span>",
+    "format-icons": [
+      "󰝦",
+      "󰪞",
+      "󰪟",
+      "󰪠",
+      "󰪡",
+      "󰪢",
+      "󰪣",
+      "󰪤",
+      "󰪥"
+    ]
+  }
+}

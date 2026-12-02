@@ -1,0 +1,82 @@
+* {
+  font-family: "DM Sans", "Symbols Nerd Font", "JetBrainsMono Nerd Font", monospace;
+  font-size: 9px;
+  font-weight: 500;
+  min-height: 0;
+}
+
+window#waybar {
+  background-color: rgba(27, 34, 32, 0);
+  color: #d3ddd8;
+}
+
+#workspaces,
+#clock,
+#battery,
+#network,
+#pulseaudio,
+#backlight {
+  background-color: #27312e;
+  min-width: 40px;
+  color: #d3ddd8;
+  margin: 5px 4px;
+  padding: 4px 9px;
+  border: 1px solid #35423e;
+  border-radius: 10px;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+#clock:hover,
+#battery:hover,
+#network:hover,
+#pulseaudio:hover,
+#backlight:hover {
+  background-color: #323f3b;
+}
+
+#workspaces {
+  padding: 2px 2px;
+}
+
+#workspaces button {
+  color: #84948e;
+  background: transparent;
+  padding: 2px 8px;
+  margin: 2px 2px;
+  border: none;
+  border-bottom: 2px solid transparent;
+}
+
+#workspaces button:hover {
+  color: #d3ddd8;
+  background-color: #323f3b;
+}
+
+#workspaces button.active {
+  color: #8ab8a8;
+  background-color: #323f3b;
+  border-bottom: 2px solid #8ab8a8;
+  font-weight: 700;
+}
+
+#workspaces button.urgent {
+  color: #1b2220;
+  background-color: #d97777;
+  border-bottom: 2px solid #d97777;
+}
+
+#pulseaudio.muted {
+  color: #84948e;
+}
+
+#network.disconnected {
+  color: #d97777;
+}
+
+#battery.warning:not(.charging) {
+  color: #d4b475;
+}
+
+#battery.critical:not(.charging) {
+  color: #d97777;
+}
